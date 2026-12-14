@@ -29,25 +29,22 @@ The implementation is in `src/main.rs`:
 
 ## Images produced
 
+The full-resolution images are in `renders/`:
+
 - `baseline_hard_shadows.png`: point-light comparison image.
-- `hero_soft_shadows_dof.png`: final image using the distributed samples.
+- `hero_soft_shadows_dof.png`: final image using distributed samples.
 - `samples_08.png` and `samples_32.png`: sample-count comparison.
 - `comparison_no_dof.png`: same scene with the lens aperture set to zero.
 - `bug_without_epsilon.png`: controlled version with the epsilon fix disabled.
 
 ## Measurement
 
-The recorded run used 640 x 400 pixels, 96 camera samples per pixel, 12 area-light samples, one scene triangle, and single-threaded rendering. On the computer used for this run, the full set of renders took about 39.42 seconds. The machine reported 8 available threads and model `Mac15,12`. The command used was `cargo run --release`.
+The recorded run used 640 x 400 pixels, 96 camera samples per pixel, 12 area-light samples, one scene triangle, and single-threaded rendering. The full set of renders took about 39.42 seconds on a Mac15,12 with 8 available hardware threads. The command used was `cargo run --release`.
 
 ## Assets and references
 
-The scene is procedural and is created in `build_scene`, so there are no external models, textures, or environment maps in this project. The academic references and what I used from each one are in `references.md`.
+The scene is procedural and is created in `build_scene`, so there are no external models, textures, or environment maps. The academic references and what I used from each one are in `references.md`.
 
 ## Poster and video
 
-`poster.pdf` is the poster export, and `make_poster.py` regenerates it. `VIDEO_SCRIPT.md` contains the narration I will use for the required five-minute video. `PRESENTATION_SCRIPT.md` contains my three-minute in-class presentation notes.
-
-After I upload the video, I will replace the following line with the actual link:
-
-`Video link: TO BE ADDED`
-
+`poster.pdf` is the poster export, and `make_poster.py` regenerates it. The required video is recorded separately and will be submitted through the course system. I will add the video link here after uploading it.
