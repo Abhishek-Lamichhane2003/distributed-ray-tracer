@@ -1,0 +1,10 @@
+[package]
+name = "distributed-ray-tracer"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+glam = "0.29"
+image = "0.25"
+rand = "0.8"
+
